@@ -1,5 +1,9 @@
 # Results
 
+Host System: 16GB RAM, Intel Xeon E3-1270V5
+USB 2.0
+
+
 ## Activation Functions
 <table>
 <tr>
