@@ -33,7 +33,7 @@
 
 <table>
 <tr>
-<th></th>	<th>Quadro</th> <th>K620</th>	<th>XEON E3</th>	<th>Movidius</th>	<th>TX1</th>	<th>TX2</th>
+<th></th>	<th>Quadro K620</th>	<th>XEON E3</th>	<th>Movidius</th>	<th>TX1</th>	<th>TX2</th>
 </tr>
 <tr>
 <td>CNN3Stepped</td><td>	453.27766</td>	<td>392.50634</td><td>	739.06091</td><td>	1150.6797</td><td>	1047.14047</td>
